@@ -3,10 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>monetto</title>
-<meta http-equiv="refresh" content="0; url=https://monetto26-rgb.github.io/kotoba-site/">
+<title>スタジオ津々浦々（monetto）</title>
+<meta name="description" content="個人で作っているスマホアプリの運営者ページです。">
+<style>
+  :root { --bg: #f6f0e1; --ink: #2b2a26; --sub: #5d594f; --line: #d9cfb8; --link: #2f5d8a; --card: #fffaf0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1f1e1b; --ink: #eeeadf; --sub: #b7b1a3; --line: #3d3a33; --link: #8fb7e0; --card: #292723; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+         font-size: 18px; line-height: 1.8; }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .lead { color: var(--sub); margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 32px 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+          padding: 16px 18px; margin: 0 0 12px; }
+  .card h3 { font-size: 19px; margin: 0 0 4px; }
+  .card p { margin: 0 0 6px; }
+  .card ul { margin: 0; padding-left: 1.2em; }
+  a { color: var(--link); }
+  footer { margin-top: 40px; color: var(--sub); font-size: 15px; }
+</style>
 </head>
 <body>
-<p><a href="https://monetto26-rgb.github.io/kotoba-site/">まいにちことば体操（サポート・プライバシーポリシー）</a></p>
+<main>
+  <h1>スタジオ津々浦々</h1>
+  <p class="lead">個人でスマホアプリを作っています。運営者：monetto</p>
+
+  <h2>アプリ</h2>
+  <div class="card">
+    <h3>まいにちことば体操</h3>
+    <p>しりとりや言葉の並べ替えで楽しむ、言葉の脳トレです。</p>
+    <ul>
+      <li><a href="https://apps.apple.com/jp/app/id6835755034">App Store で見る</a></li>
+      <li><a href="https://monetto26-rgb.github.io/kotoba-site/">サポート・プライバシーポリシー</a></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>ツムタビ（開発中）</h3>
+    <p>相棒の犬が、すれ違った人のスマホを渡って日本を旅するゲームです。</p>
+  </div>
+
+  <h2>お知らせ</h2>
+  <div class="card">
+    <p>開発の様子やテスターの募集は X でお知らせしています。</p>
+    <p><a href="https://x.com/studio_tutuura">X（@studio_tutuura）</a></p>
+  </div>
+
+  <footer>&copy; 2026 monetto</footer>
+</main>
 </body>
 </html>
